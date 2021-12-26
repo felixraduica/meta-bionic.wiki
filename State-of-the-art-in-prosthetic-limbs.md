@@ -21,5 +21,5 @@ Functional 3D printed robotic arm - https://www.unlimitedtomorrow.com/ <br>
 ## Duke arm - University of Utah
 Motorized prosthetic arm with thought control and touch sense - https://www.mobiusbionics.com/luke-arm/ <br>
 ## Chalmers University of technology
-Mind-controlled arm prostheses - https://www.chalmers.se/en/departments/e2/news/Pages/Mind-controlled-arm-prostheses-now-a-part-of-everyday-life.aspx
+Mind-controlled arm prostheses - https://www.chalmers.se/en/departments/e2/news/Pages/Mind-controlled-arm-prostheses-now-a-part-of-everyday-life.aspx <br>
 [Video source](https://www.youtube.com/watch?v=5FGRXoscF14)
