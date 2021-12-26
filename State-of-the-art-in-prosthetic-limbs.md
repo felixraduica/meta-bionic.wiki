@@ -1,4 +1,4 @@
-# Comercial
+# Comercial backed
 ## Naked prosthetics 
 Custom fabricated finger prostheses to replace partial loss of a finger - https://www.npdevices.com/ <br>
 ## Zeus arm 
@@ -10,9 +10,16 @@ Low cost 3D printed bionic arm - https://maxbionic.com/ <br>
 Multiarticular - https://www.taskaprosthetics.com/ <br>
 ## Nexus Covvi 
 Multiarticular myoelectric hand - https://www.covvi.com/nexus-hand/ <br>
-Hero arm - https://openbionics.com/en/hero-arm/ <br>
-True Limb - https://www.unlimitedtomorrow.com/ <br>
+## Hero arm 
+Advanced bionic arm 3D printed and medically certified - https://openbionics.com/en/hero-arm/ <br>
+## Brainco
+AI powered prosthetic hand - https://brainco.tech/brain-robotics-prosthetic/
+## True Limb 
+Functional 3D printed robotic arm - https://www.unlimitedtomorrow.com/ <br>
 
-# University
-## Duke arm
+# University backed
+## Duke arm - University of Utah
 Motorized prosthetic arm with thought control and touch sense - https://www.mobiusbionics.com/luke-arm/ <br>
+## Chalmers University of technology
+Mind-controlled arm prostheses - https://www.chalmers.se/en/departments/e2/news/Pages/Mind-controlled-arm-prostheses-now-a-part-of-everyday-life.aspx
+[Video source](https://www.youtube.com/watch?v=5FGRXoscF14)
