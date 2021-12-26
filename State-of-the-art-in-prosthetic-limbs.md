@@ -10,12 +10,16 @@ Low cost 3D printed bionic arm - https://maxbionic.com/ <br>
 Multiarticular - https://www.taskaprosthetics.com/ <br>
 ## Nexus Covvi 
 Multiarticular myoelectric hand - https://www.covvi.com/nexus-hand/ <br>
-## Hero arm 
+## Open Bionics Hero arm 
 Advanced bionic arm 3D printed and medically certified - https://openbionics.com/en/hero-arm/ <br>
 ## Brainco
 AI powered prosthetic hand - https://brainco.tech/brain-robotics-prosthetic/
 ## True Limb 
 Functional 3D printed robotic arm - https://www.unlimitedtomorrow.com/ <br>
+## BeBionic
+Intelligent bonic hand - https://www.ottobockus.com/prosthetics/upper-limb-prosthetics/solution-overview/bebionic-hand/ <br>
+## Michelangelo hand
+Highly natural design - https://www.ottobockus.com/prosthetics/upper-limb-prosthetics/solution-overview/michelangelo-prosthetic-hand/ <br>
 
 # University backed
 ## Duke arm - University of Utah
