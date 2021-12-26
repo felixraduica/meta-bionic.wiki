@@ -22,6 +22,8 @@ Intelligent bonic hand - https://www.ottobockus.com/prosthetics/upper-limb-prost
 Highly natural design - https://www.ottobockus.com/prosthetics/upper-limb-prosthetics/solution-overview/michelangelo-prosthetic-hand/ <br>
 ## Ada robotic hand Open Bionics
 Instructable available - https://www.instructables.com/Ada-Robotic-Hand-Open-Bionics/
+## Victoria hand project
+Low-cost 3D printed hands - https://www.victoriahandproject.com/vhp-hands <br>
 
 # University backed
 ## Duke arm - University of Utah
