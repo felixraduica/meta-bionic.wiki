@@ -28,4 +28,6 @@ Instructable available - https://www.instructables.com/Ada-Robotic-Hand-Open-Bio
 Motorized prosthetic arm with thought control and touch sense - https://www.mobiusbionics.com/luke-arm/ <br>
 ## Chalmers University of technology
 Mind-controlled arm prostheses - https://www.chalmers.se/en/departments/e2/news/Pages/Mind-controlled-arm-prostheses-now-a-part-of-everyday-life.aspx <br>
+## University of Alberta Blinc lab
+The Handi hand - https://blinclab.ca/research/device-development/the-handi-hand/ <br>
 [Video source](https://www.youtube.com/watch?v=5FGRXoscF14)
