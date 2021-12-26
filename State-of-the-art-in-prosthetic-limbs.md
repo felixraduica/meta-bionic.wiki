@@ -1,7 +1,7 @@
-Zeus arm - https://aetherbiomedical.com/product/#aether_fold_02
-Duke arm - https://www.mobiusbionics.com/luke-arm/
-Max Bionic - https://maxbionic.com/
-Taska hand - https://www.taskaprosthetics.com/
-Nexus Covvi - https://www.covvi.com/nexus-hand/
-Hero arm - https://openbionics.com/en/hero-arm/
-True Limb - https://www.unlimitedtomorrow.com/
+Zeus arm - https://aetherbiomedical.com/product/#aether_fold_02 <br>
+Duke arm - https://www.mobiusbionics.com/luke-arm/ <br>
+Max Bionic - https://maxbionic.com/ <br>
+Taska hand - https://www.taskaprosthetics.com/ <br>
+Nexus Covvi - https://www.covvi.com/nexus-hand/ <br>
+Hero arm - https://openbionics.com/en/hero-arm/ <br>
+True Limb - https://www.unlimitedtomorrow.com/ <br>
