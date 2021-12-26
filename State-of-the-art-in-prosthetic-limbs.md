@@ -1,7 +1,15 @@
-Zeus arm - https://aetherbiomedical.com/product/#aether_fold_02 <br>
-Duke arm - https://www.mobiusbionics.com/luke-arm/ <br>
+# Comercial
+## Naked prosthetics 
+Custom fabricated finger prostheses to replace partial loss of a finger - https://www.npdevices.com/ <br>
+## Zeus arm 
+Multi-action bionic limb - https://aetherbiomedical.com/product/#aether_fold_02 <br>
+
 Max Bionic - https://maxbionic.com/ <br>
 Taska hand - https://www.taskaprosthetics.com/ <br>
 Nexus Covvi - https://www.covvi.com/nexus-hand/ <br>
 Hero arm - https://openbionics.com/en/hero-arm/ <br>
 True Limb - https://www.unlimitedtomorrow.com/ <br>
+
+# University
+## Duke arm
+Motorized prosthetic arm - https://www.mobiusbionics.com/luke-arm/ <br>
