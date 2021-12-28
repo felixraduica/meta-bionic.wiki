@@ -24,6 +24,10 @@ Highly natural design - https://www.ottobockus.com/prosthetics/upper-limb-prosth
 Instructable available - https://www.instructables.com/Ada-Robotic-Hand-Open-Bionics/
 ## Victoria hand project
 Low-cost 3D printed hands - https://www.victoriahandproject.com/vhp-hands <br>
+## I-Digits Quantum Ossur
+Myoelectric partial hand prosthetic - https://www.ossur.com/en-us/prosthetics/arms/i-digits-quantum
+## Hand and forarm InMoov
+Part of the InMoov robot - http://inmoov.fr/hand-and-forarm/
 
 # University backed
 ## Duke arm - University of Utah
