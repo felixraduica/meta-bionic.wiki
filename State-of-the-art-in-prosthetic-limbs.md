@@ -28,6 +28,8 @@ Low-cost 3D printed hands - https://www.victoriahandproject.com/vhp-hands <br>
 Myoelectric partial hand prosthetic - https://www.ossur.com/en-us/prosthetics/arms/i-digits-quantum
 ## Hand and forarm InMoov
 Part of the InMoov robot - http://inmoov.fr/hand-and-forarm/
+## TBM hand
+Designed for children - https://www.researchgate.net/publication/261288586_Conceptual_Design_of_3_Independent_Motor_Actuation_Transmission_Systems_for_Low-Cost_Anthropomorphic_Prosthetic_Hand
 
 # University backed
 ## Duke arm - University of Utah
@@ -37,3 +39,16 @@ Mind-controlled arm prostheses - https://www.chalmers.se/en/departments/e2/news/
 ## University of Alberta Blinc lab
 The Handi hand - https://blinclab.ca/research/device-development/the-handi-hand/ <br>
 [Video source](https://www.youtube.com/watch?v=5FGRXoscF14)
+<br>
+## The Remedi hand Southampton University
+Prosthetic hand - https://www.ecs.soton.ac.uk/research/projects/132/
+<br>
+## FluidHand 3 Orthopedic University Hospital, Heidelberg, Germany
+Multifunctional prosthetic - https://journals.lww.com/jpojournal/fulltext/2009/04000/The_FLUIDHAND_III__A_Multifunctional_Prosthetic.5.aspx
+<br>
+## Hit hand 2 DLR Institute of robotics and mechatronics
+Prosthetic hand - https://www.dlr.de/rm/en/desktopdefault.aspx/tabid-9656/16605_read-40515/
+<br>
+
+# Research journal sources
+Journal of Prosthetics and Orthotics - https://journals.lww.com/jpojournal/pages/default.aspx
