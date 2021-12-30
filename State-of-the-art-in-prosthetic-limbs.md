@@ -49,6 +49,8 @@ Multifunctional prosthetic - https://journals.lww.com/jpojournal/fulltext/2009/0
 ## Hit hand 2 DLR Institute of robotics and mechatronics
 Prosthetic hand - https://www.dlr.de/rm/en/desktopdefault.aspx/tabid-9656/16605_read-40515/
 <br>
+## PriMA Florida Tech
+Prosthetic used by students to learn - https://sites.google.com/site/3dprintprosthetic/
 
 # Research journal sources
 Journal of Prosthetics and Orthotics - https://journals.lww.com/jpojournal/pages/default.aspx
