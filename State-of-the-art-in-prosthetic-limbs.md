@@ -33,6 +33,10 @@ Designed for children - https://www.researchgate.net/publication/261288586_Conce
 ## The shadow hand Shadow robot company
 Robotic hand - https://www.shadowrobot.com/dexterous-hand-series/
 
+## The Highly biomimetic and anthropomorphic robotic hand
+zhe xu - https://homes.cs.washington.edu/~todorov/papers/XuICRA16.pdf  
+
+
 # University backed
 ## Duke arm - University of Utah
 Motorized prosthetic arm with thought control and touch sense - https://www.mobiusbionics.com/luke-arm/ <br>
