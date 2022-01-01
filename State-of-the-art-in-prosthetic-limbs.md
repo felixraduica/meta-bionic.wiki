@@ -30,6 +30,8 @@ Myoelectric partial hand prosthetic - https://www.ossur.com/en-us/prosthetics/ar
 Part of the InMoov robot - http://inmoov.fr/hand-and-forarm/
 ## TBM hand
 Designed for children - https://www.researchgate.net/publication/261288586_Conceptual_Design_of_3_Independent_Motor_Actuation_Transmission_Systems_for_Low-Cost_Anthropomorphic_Prosthetic_Hand
+## The shadow hand Shadow robot company
+Robotic hand - https://www.shadowrobot.com/dexterous-hand-series/
 
 # University backed
 ## Duke arm - University of Utah
