@@ -51,6 +51,9 @@ Prosthetic hand - https://www.dlr.de/rm/en/desktopdefault.aspx/tabid-9656/16605_
 <br>
 ## PriMA Florida Tech
 Prosthetic used by students to learn - https://sites.google.com/site/3dprintprosthetic/
+<br>
+## Fllex hand ver 2 Korea Tech
+Robotic hand - https://www.youtube.com/watch?v=cZuzXdMyJsA
 
 # Research journal sources
 Journal of Prosthetics and Orthotics - https://journals.lww.com/jpojournal/pages/default.aspx
