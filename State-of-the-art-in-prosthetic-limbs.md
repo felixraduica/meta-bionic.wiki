@@ -35,7 +35,8 @@ Robotic hand - https://www.shadowrobot.com/dexterous-hand-series/
 
 ## The Highly biomimetic and anthropomorphic robotic hand
 zhe xu - https://homes.cs.washington.edu/~todorov/papers/XuICRA16.pdf  
-
+## LIMS KoreaTech
+The fast and safe robot arm - https://www.youtube.com/watch?v=jM5Sy5Eu9pA
 
 # University backed
 ## Duke arm - University of Utah
