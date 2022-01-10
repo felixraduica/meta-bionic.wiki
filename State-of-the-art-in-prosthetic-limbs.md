@@ -63,6 +63,9 @@ Prosthetic used by students to learn - https://sites.google.com/site/3dprintpros
 <br>
 ## Fllex hand ver 2 Korea Tech
 Robotic hand - https://www.youtube.com/watch?v=cZuzXdMyJsA
+<br>
+## Hannes Italian Institute of Technology
+The polyarticulated hand - https://rehab.iit.it/en/device-development-rehab-technologies-iit-inail-lab/
 
 # Research journal sources
 Journal of Prosthetics and Orthotics - https://journals.lww.com/jpojournal/pages/default.aspx
