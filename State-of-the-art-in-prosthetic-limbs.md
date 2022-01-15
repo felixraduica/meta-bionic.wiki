@@ -71,4 +71,5 @@ The polyarticulated hand - https://rehab.iit.it/en/device-development-rehab-tech
 
 # Research journal sources
 Journal of Prosthetics and Orthotics - https://journals.lww.com/jpojournal/pages/default.aspx <br>
-Prosthesis - https://www.mdpi.com/journal/prosthesis
+Prosthesis - https://www.mdpi.com/journal/prosthesis <br>
+CANADIAN PROSTHETICS & ORTHOTICS JOURNAL - https://jps.library.utoronto.ca/index.php/cpoj
