@@ -39,6 +39,8 @@ zhe xu - https://homes.cs.washington.edu/~todorov/papers/XuICRA16.pdf
 The fast and safe robot arm - https://www.youtube.com/watch?v=jM5Sy5Eu9pA
 ## LIMS 2
 https://www.youtube.com/watch?v=aLaqMreVj9o
+## TGH Taiwan God Hand
+TGH 2.5 - https://www.youtube.com/watch?v=iwEHHJZqyMQ
 
 # University backed
 ## Duke arm - University of Utah
