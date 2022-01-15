@@ -70,4 +70,5 @@ Robotic hand - https://www.youtube.com/watch?v=cZuzXdMyJsA
 The polyarticulated hand - https://rehab.iit.it/en/device-development-rehab-technologies-iit-inail-lab/
 
 # Research journal sources
-Journal of Prosthetics and Orthotics - https://journals.lww.com/jpojournal/pages/default.aspx
+Journal of Prosthetics and Orthotics - https://journals.lww.com/jpojournal/pages/default.aspx <br>
+Prosthesis - https://www.mdpi.com/journal/prosthesis
