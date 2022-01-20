@@ -41,6 +41,8 @@ The fast and safe robot arm - https://www.youtube.com/watch?v=jM5Sy5Eu9pA
 https://www.youtube.com/watch?v=aLaqMreVj9o
 ## TGH Taiwan God Hand
 TGH 2.5 - https://www.youtube.com/watch?v=iwEHHJZqyMQ
+## Morph2 Infinite Biomedical Technologies
+IBT - http://i-biomed.com/
 
 # University backed
 ## Duke arm - University of Utah
