@@ -70,8 +70,13 @@ Robotic hand - https://www.youtube.com/watch?v=cZuzXdMyJsA
 <br>
 ## Hannes Italian Institute of Technology
 The polyarticulated hand - https://rehab.iit.it/en/device-development-rehab-technologies-iit-inail-lab/
+<br>
+## Razor University of Glasgow
+Razor solar feel hand- https://www.youtube.com/watch?v=NQtalR5qLZM
 
 # Research journal sources
 Journal of Prosthetics and Orthotics - https://journals.lww.com/jpojournal/pages/default.aspx <br>
 Prosthesis - https://www.mdpi.com/journal/prosthesis <br>
-CANADIAN PROSTHETICS & ORTHOTICS JOURNAL - https://jps.library.utoronto.ca/index.php/cpoj
+CANADIAN PROSTHETICS & ORTHOTICS JOURNAL - https://jps.library.utoronto.ca/index.php/cpoj<br>
+# Prof research
+PROFESSOR RAVINDER DAHIYA https://www.gla.ac.uk/schools/engineering/staff/ravinderdahiya/
