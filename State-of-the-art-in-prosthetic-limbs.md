@@ -80,3 +80,5 @@ Prosthesis - https://www.mdpi.com/journal/prosthesis <br>
 CANADIAN PROSTHETICS & ORTHOTICS JOURNAL - https://jps.library.utoronto.ca/index.php/cpoj<br>
 # Prof research
 PROFESSOR RAVINDER DAHIYA https://www.gla.ac.uk/schools/engineering/staff/ravinderdahiya/
+#Wichita State University
+Robotics lab research on hand prosthetics - https://www.wichita.edu/research/bme/Research.php
