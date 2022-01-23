@@ -82,3 +82,7 @@ CANADIAN PROSTHETICS & ORTHOTICS JOURNAL - https://jps.library.utoronto.ca/index
 PROFESSOR RAVINDER DAHIYA https://www.gla.ac.uk/schools/engineering/staff/ravinderdahiya/
 #Wichita State University
 Robotics lab research on hand prosthetics - https://www.wichita.edu/research/bme/Research.php
+
+#Finger Linkage systems
+Link finger mechanism - https://www.youtube.com/watch?v=rdeRmJQ0eUI
+DARA robot finger mechanism - https://www.youtube.com/watch?v=dOoeGsSZwnw
