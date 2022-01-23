@@ -86,4 +86,5 @@ Robotics lab research on hand prosthetics - https://www.wichita.edu/research/bme
 # Finger Linkage systems
 
 Link finger mechanism - https://www.youtube.com/watch?v=rdeRmJQ0eUI <br>
-DARA robot finger mechanism - https://www.youtube.com/watch?v=dOoeGsSZwnw
+DARA robot finger mechanism - https://www.youtube.com/watch?v=dOoeGsSZwnw <br>
+Underactuated finger mechanism with geartrain - https://www.youtube.com/watch?v=jntNC-nq5NE
