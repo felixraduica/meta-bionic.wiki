@@ -43,7 +43,8 @@ https://www.youtube.com/watch?v=aLaqMreVj9o
 TGH 2.5 - https://www.youtube.com/watch?v=iwEHHJZqyMQ
 ## Morph2 Infinite Biomedical Technologies
 IBT - http://i-biomed.com/
-
+## FLLEX hand
+FLLEX hand - https://www.youtube.com/watch?v=n_7N_fpTs0g
 # University backed
 ## Duke arm - University of Utah
 Motorized prosthetic arm with thought control and touch sense - https://www.mobiusbionics.com/luke-arm/ <br>
