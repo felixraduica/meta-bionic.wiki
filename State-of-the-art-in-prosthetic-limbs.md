@@ -74,6 +74,9 @@ The polyarticulated hand - https://rehab.iit.it/en/device-development-rehab-tech
 <br>
 ## Razor University of Glasgow
 Razor solar feel hand- https://www.youtube.com/watch?v=NQtalR5qLZM
+<br>
+## ITK Japan
+Handroid - https://www.youtube.com/watch?v=zAxGBPTZF9I
 
 # Research journal sources
 Journal of Prosthetics and Orthotics - https://journals.lww.com/jpojournal/pages/default.aspx <br>
