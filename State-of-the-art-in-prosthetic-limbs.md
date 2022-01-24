@@ -96,3 +96,4 @@ Robotic hand mechanism Bionic hand - https://www.youtube.com/watch?v=zNDGIdBsGtA
 Better underactuated finger mechanism - https://www.youtube.com/watch?v=pk4_8ZOuXeA <br>
 Even better underactuated finger mechanism - https://www.youtube.com/watch?v=9jGvsrllroA <br>
 Knick's prosthetic finger v 3.5.5 - https://www.youtube.com/watch?v=IBlWcIkraBw <br>
+https://www.thingiverse.com/thing:1340624 <br>
