@@ -45,6 +45,11 @@ TGH 2.5 - https://www.youtube.com/watch?v=iwEHHJZqyMQ
 IBT - http://i-biomed.com/
 ## FLLEX hand
 FLLEX hand - https://www.youtube.com/watch?v=n_7N_fpTs0g
+## Flexy hand 1&2
+Steve Woods - https://www.thingiverse.com/thing:242639
+https://www.thingiverse.com/thing:380665
+
+
 # University backed
 ## Duke arm - University of Utah
 Motorized prosthetic arm with thought control and touch sense - https://www.mobiusbionics.com/luke-arm/ <br>
