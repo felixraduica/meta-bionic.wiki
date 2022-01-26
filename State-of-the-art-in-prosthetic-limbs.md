@@ -32,7 +32,6 @@ Part of the InMoov robot - http://inmoov.fr/hand-and-forarm/
 Designed for children - https://www.researchgate.net/publication/261288586_Conceptual_Design_of_3_Independent_Motor_Actuation_Transmission_Systems_for_Low-Cost_Anthropomorphic_Prosthetic_Hand
 ## The shadow hand Shadow robot company
 Robotic hand - https://www.shadowrobot.com/dexterous-hand-series/
-
 ## The Highly biomimetic and anthropomorphic robotic hand
 zhe xu - https://homes.cs.washington.edu/~todorov/papers/XuICRA16.pdf  
 ## LIMS KoreaTech
@@ -48,6 +47,11 @@ FLLEX hand - https://www.youtube.com/watch?v=n_7N_fpTs0g
 ## Flexy hand 1&2
 Steve Woods - https://www.thingiverse.com/thing:242639
 https://www.thingiverse.com/thing:380665
+## Gifu hand 3
+Antropomorphic robot hand - https://www.youtube.com/watch?v=ZlQl9oMusXQ
+http://mindtrans.narod.ru/pdfs/Gifu_Hand_III.pdf
+## Dist-hand
+Dextrous gripper - https://ieeexplore.ieee.org/document/680623
 
 
 # University backed
@@ -82,6 +86,21 @@ Razor solar feel hand- https://www.youtube.com/watch?v=NQtalR5qLZM
 <br>
 ## ITK Japan
 Handroid - https://www.youtube.com/watch?v=zAxGBPTZF9I
+## DLR hand 2
+https://www.dlr.de/rm/en/desktopdefault.aspx/tabid-11671/#gallery/28631
+<br>
+## Barrett hand
+Integrated with ROS - http://wiki.ros.org/Robots/BarrettHand
+<br>
+## Belgrade/USC hand
+https://www.semanticscholar.org/paper/Control-architecture-for-the-Belgrade%2FUSC-hand-Bekey-Tomovic/5815065789812b28bdb19c342c89973805f84edd
+<br>
+## Utah/MIT hand
+Dextrous hand - https://ieeexplore.ieee.org/abstract/document/1087395
+<br>
+## Stanford/JPL hand
+https://ieeexplore.ieee.org/document/1088031
+<br>
 
 # Research journal sources
 Journal of Prosthetics and Orthotics - https://journals.lww.com/jpojournal/pages/default.aspx <br>
