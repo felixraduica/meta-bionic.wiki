@@ -52,7 +52,34 @@ Antropomorphic robot hand - https://www.youtube.com/watch?v=ZlQl9oMusXQ
 http://mindtrans.narod.ru/pdfs/Gifu_Hand_III.pdf
 ## Dist-hand
 Dextrous gripper - https://ieeexplore.ieee.org/document/680623
-
+## Robotiq gripper
+https://www.youtube.com/watch?v=vg3PtWXJcyw
+## Blackfingers hand
+https://www.semanticscholar.org/paper/Blackfingers%3A-an-Artificial-Hand-that-Copies-Human-Gini-Folgheraiter/c4171da51eee7823ff6cd2f5486c9d70fe531162
+## Tuat/karlsruhe humanoid hand
+https://www.researchgate.net/publication/3882221_Design_of_the_TUATKarlsruhe_humanoid_hand
+## Ultralight hand
+https://ieeexplore.ieee.org/document/932988
+## Shadow EDC hand
+https://www.shadowrobot.com/ethercat-hand-released/
+## High-speed hand
+https://www.youtube.com/watch?v=-KxjVlaLBmk
+## IH2 Azzurra hand
+https://www.prensilia.com/wp-content/uploads/support/doc/DS-IH2-v02.pdf
+## FRH4 hand
+https://ieeexplore.ieee.org/document/4755987
+## UB hand 3
+https://ieeexplore.ieee.org/document/1570811
+## SMA hand
+https://www.frontiersin.org/articles/10.3389/frobt.2020.608841/full
+## KITECH hand
+https://ieeexplore.ieee.org/abstract/document/7763772
+## The PISA/IIT softhand
+http://www.centropiaggio.unipi.it/pisaiit-softhand
+## Soft robotic hand
+https://www.youtube.com/watch?v=Vpa33EhN3R8
+## RBO hand 2
+https://www.researchgate.net/figure/The-RBO-Hand-2-is-a-compliant-underactuated-robotic-hand-capable-of-dexterous-grasping_fig4_283186631
 
 # University backed
 ## Duke arm - University of Utah
@@ -100,6 +127,9 @@ Dextrous hand - https://ieeexplore.ieee.org/abstract/document/1087395
 <br>
 ## Stanford/JPL hand
 https://ieeexplore.ieee.org/document/1088031
+<br>
+## iHY hand
+http://www.centropiaggio.unipi.it/pisaiit-softhand
 <br>
 
 # Research journal sources
