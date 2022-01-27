@@ -80,6 +80,8 @@ http://www.centropiaggio.unipi.it/pisaiit-softhand
 https://www.youtube.com/watch?v=Vpa33EhN3R8
 ## RBO hand 2
 https://www.researchgate.net/figure/The-RBO-Hand-2-is-a-compliant-underactuated-robotic-hand-capable-of-dexterous-grasping_fig4_283186631
+## ARX X1M
+https://hackaday.io/project/169585-arx-hand-project-x1m
 
 # University backed
 ## Duke arm - University of Utah
