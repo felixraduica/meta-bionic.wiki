@@ -82,6 +82,10 @@ https://www.youtube.com/watch?v=Vpa33EhN3R8
 https://www.researchgate.net/figure/The-RBO-Hand-2-is-a-compliant-underactuated-robotic-hand-capable-of-dexterous-grasping_fig4_283186631
 ## ARX X1M
 https://hackaday.io/project/169585-arx-hand-project-x1m
+## Hintha modular prosthetic hand
+https://hackaday.io/project/162231-hintha-modular-prosthetic-hand
+## Robotic hand with interchangeble gripper tyoes
+https://hackaday.io/project/114622-robotic-hand-with-interchangable-gripper-types
 
 # University backed
 ## Duke arm - University of Utah
