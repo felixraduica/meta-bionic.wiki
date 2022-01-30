@@ -86,6 +86,10 @@ https://hackaday.io/project/169585-arx-hand-project-x1m
 https://hackaday.io/project/162231-hintha-modular-prosthetic-hand
 ## Robotic hand with interchangeble gripper tyoes
 https://hackaday.io/project/114622-robotic-hand-with-interchangable-gripper-types
+## Hackberry hand
+Exiii hackberry hand test - https://www.youtube.com/watch?v=e37vF25LN1g
+http://exiii-hackberry.com/
+
 
 # University backed
 ## Duke arm - University of Utah
@@ -157,3 +161,4 @@ Better underactuated finger mechanism - https://www.youtube.com/watch?v=pk4_8ZOu
 Even better underactuated finger mechanism - https://www.youtube.com/watch?v=9jGvsrllroA <br>
 Knick's prosthetic finger v 3.5.5 - https://www.youtube.com/watch?v=IBlWcIkraBw <br>
 https://www.thingiverse.com/thing:1340624 <br>
+Hackberry finger mechanism https://www.youtube.com/watch?v=Ja_jQvGXULs  <br>
