@@ -145,6 +145,9 @@ https://ieeexplore.ieee.org/document/1088031
 ## iHY hand
 http://www.centropiaggio.unipi.it/pisaiit-softhand
 <br>
+## SVNIT SURAT
+https://www.youtube.com/watch?v=_LZCV5uOXXg
+<br>
 
 # Research journal sources
 Journal of Prosthetics and Orthotics - https://journals.lww.com/jpojournal/pages/default.aspx <br>
