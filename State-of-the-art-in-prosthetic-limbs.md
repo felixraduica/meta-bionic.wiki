@@ -89,9 +89,13 @@ https://hackaday.io/project/114622-robotic-hand-with-interchangable-gripper-type
 ## Hackberry hand
 Exiii hackberry hand test - https://www.youtube.com/watch?v=e37vF25LN1g
 http://exiii-hackberry.com/
-
+## LUKE ARM DARPA and Mobius Bionics
+https://www.youtube.com/watch?v=QGPEmtwGqZA
+https://www.youtube.com/watch?v=Zg-FH1Gn2Ls
 
 # University backed
+## LUKE ARM Utah University
+https://www.youtube.com/watch?v=T_XPRI7in9g <br>
 ## Duke arm - University of Utah
 Motorized prosthetic arm with thought control and touch sense - https://www.mobiusbionics.com/luke-arm/ <br>
 ## Chalmers University of technology
@@ -164,3 +168,5 @@ Knick's prosthetic finger v 3.5.5 - https://www.youtube.com/watch?v=IBlWcIkraBw 
 https://www.thingiverse.com/thing:1340624 <br>
 Hackberry finger mechanism https://www.youtube.com/watch?v=Ja_jQvGXULs  <br>
 Fingerlinktest - https://www.youtube.com/watch?v=uoCSsTQmOU4 <br>
+FingerLinkageTest - https://www.youtube.com/watch?v=NuEuOK_ar44 <br>
+Gamache big finger hand early test - https://www.youtube.com/watch?v=6WBolgQSRa0 <br>
