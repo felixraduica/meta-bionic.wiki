@@ -163,3 +163,4 @@ Even better underactuated finger mechanism - https://www.youtube.com/watch?v=9jG
 Knick's prosthetic finger v 3.5.5 - https://www.youtube.com/watch?v=IBlWcIkraBw <br>
 https://www.thingiverse.com/thing:1340624 <br>
 Hackberry finger mechanism https://www.youtube.com/watch?v=Ja_jQvGXULs  <br>
+Fingerlinktest - https://www.youtube.com/watch?v=uoCSsTQmOU4 <br>
