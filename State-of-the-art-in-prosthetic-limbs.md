@@ -176,3 +176,4 @@ Gamache big finger hand early test - https://www.youtube.com/watch?v=6WBolgQSRa0
 Backhoe mechanism - https://www.youtube.com/watch?v=LDMHvgL14O4 <br>
 Basic concept of FLLEX finger hand - https://www.youtube.com/watch?v=PpH71c6ziw0 <br>
 New design for 3rd and 4th digits - https://www.youtube.com/watch?v=TYnJ5dq3BDw <br>
+Point digit demo - https://www.youtube.com/watch?v=-KIGv4FSfYs
