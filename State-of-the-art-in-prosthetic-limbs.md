@@ -3,7 +3,8 @@
 Custom fabricated finger prostheses to replace partial loss of a finger - https://www.npdevices.com/ <br>
 ## Zeus arm 
 Multi-action bionic limb - https://aetherbiomedical.com/product/#aether_fold_02 <br>
-
+## x limb mini
+https://www.youtube.com/watch?v=TOFy_0TReHM <br>
 ## Max Bionic 
 Low cost 3D printed bionic arm - https://maxbionic.com/ <br>
 ## Taska hand 
