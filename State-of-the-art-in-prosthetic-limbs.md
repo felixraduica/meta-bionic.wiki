@@ -154,13 +154,12 @@ https://www.youtube.com/watch?v=_LZCV5uOXXg
 Journal of Prosthetics and Orthotics - https://journals.lww.com/jpojournal/pages/default.aspx <br>
 Prosthesis - https://www.mdpi.com/journal/prosthesis <br>
 CANADIAN PROSTHETICS & ORTHOTICS JOURNAL - https://jps.library.utoronto.ca/index.php/cpoj<br>
+IEEE/ASME Transactions Mechatronics https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=3516 <br>
+
 # Prof research
 PROFESSOR RAVINDER DAHIYA https://www.gla.ac.uk/schools/engineering/staff/ravinderdahiya/
 #Wichita State University
 Robotics lab research on hand prosthetics - https://www.wichita.edu/research/bme/Research.php
-
-# IEEE/ASME Transactions Mechatronics
-https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=3516
 
 # Finger Linkage systems
 
